@@ -1,1 +1,9 @@
-Welcome to the OGAM-June wiki!
+Contributors:
+Paige @radmint
+croknight
+Phil
+Sapra
+Niilo
+CaracoLina
+Keyan
+Thulkrast
