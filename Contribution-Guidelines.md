@@ -1,3 +1,16 @@
+**Table of Contents**
+> - [Coding Conventions](#coding-conventions)
+>   - [Naming](#naming)
+> - [Github Guidelines](#github-guidelines)
+>    - [Branching](#branching)
+>    - [Committing](#committing)
+>    - [Pull Requests](#pull-requests)
+>    - [Merging](#merging)
+
+# Coding Conventions
+
+## Naming
+
 # Github Guidelines
 
 ## Branching
