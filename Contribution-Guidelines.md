@@ -17,3 +17,4 @@
 ## Merging
 - When merging to main, use squash commit
 - Author is in charge of merging their work after it has been reviewed
+- Policy has been set to auto-delete merged branches from remote but these can be restored or still accessed locally if needed.
