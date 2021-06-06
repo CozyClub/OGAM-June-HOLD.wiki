@@ -1,9 +1,3 @@
-Contributors:
-- Paige @radmint
-- croknight
-- Phil
-- Sapra
-- Niilo
-- CaracoLina
-- Keyan
-- Thulkrast
+Go to:
+- [Game Design Document]()
+- [Contribution Guidelines]()
